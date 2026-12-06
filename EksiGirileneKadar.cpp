@@ -7,7 +7,7 @@
 int main()
 {
 	
-	int entered;
+	int entered=0;
 	printf("Sayi girmeye basla:");
 	
 	

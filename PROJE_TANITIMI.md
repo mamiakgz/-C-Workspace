@@ -65,13 +65,3 @@ g++ DosyaAdi.cpp -o program && ./program
 | `ZamanHesaplama.cpp` | `struct` ile iki zaman değerini (saat:dk:sn) toplar |
 | `yıldızlandın.cpp` | Girilen n kadar satırlık ortalanmış yıldız üçgeni (piramit) çizer |
 | `EksiGirileneKadar.cpp` | Negatif sayı girilene kadar döngüde sayı okur |
-
-## Bilinen Eksikler
-
-Bu bir öğrenme deposu olduğu için bazı dosyalarda bilinen hatalar vardır; örneğin:
-
-- `OrganizeSayilar.cpp`: `tumToplam=...;N` satırında yazım hatası var, derlenmez.
-- `ArtGeoHarmOrtalamai.cpp`: tamsayı bölme (`toplam/n`, `1/n`) ve başlangıç değerleri (`toplam=1`, `harmort=1.0`) yüzünden sonuçlar hatalı çıkar.
-- `yıldızlandın.cpp`: `bos=n-1` ifadesi `n` okunmadan önce hesaplanır.
-- `EksiGirileneKadar.cpp`: `entered` değişkeni başlatılmadan kullanılır.
-- `ZamanHesaplama.cpp`: saniye taşması 60 yerine 100 üzerinden hesaplanır.

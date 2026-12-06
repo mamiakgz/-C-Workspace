@@ -36,10 +36,10 @@ int main()
 	toplam.dk=z1.dk+z2.dk;
 	toplam.san=z1.san+z2.san;
 	
-	if(z1.san+z2.san>=100)
+	if(z1.san+z2.san>=60)
 	{
 		toplam.dk++;
-		toplam.san=toplam.san-100;
+		toplam.san=toplam.san-60;
 	}
 	if(z1.dk+z2.dk>=60)
 	{
