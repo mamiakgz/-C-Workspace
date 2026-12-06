@@ -30,7 +30,7 @@ int main(){
 		toplamC= toplamC*i;
 	}
 	
-	int tumToplam=(toplamA+toplamB+toplamC);N
+	int tumToplam=(toplamA+toplamB+toplamC);
 	if(sayi == tumToplam)
 		printf("bu sayi organize sayidir");
 	else

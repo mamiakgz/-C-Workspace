@@ -11,10 +11,10 @@ int main()
 	int yildiz,bos;
 	
 	yildiz=1;
-	bos=n-1;
 	
 	printf("Bir sayi giriniz: ");
 	scanf("%d",&n);
+	bos=n-1;
 	
 	
 	

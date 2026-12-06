@@ -7,7 +7,7 @@ void aritmatik(int toplam,int n)
 	
 	float aritmatik;
 	
-	aritmatik=toplam/n;
+	aritmatik=(float)toplam/n;
 	
 	printf("Aritmetik ortalamsi: %.2f \n",aritmatik);	
 }
@@ -21,14 +21,14 @@ int main()
 	scanf("%d",&n);
 	int dizi[n];
 	geoort=1;
-	harmort=1.0;
+	harmort=0.0;
 		for(int i=0;i<n;i++)
 		{
 			printf("%d. elemani giriniz: ",i+1);	
 			scanf("%d",&dizi[i]);
 					
 		}	
-	int toplam=1;		
+	int toplam=0;		
 		for(int i=0;i<n;i++)
 		{
 			toplam=toplam+dizi[i];
@@ -37,7 +37,7 @@ int main()
 		}
 		
 		
-	geoort=pow(geoort,(1/n));
+	geoort=pow(geoort,(1.0/n));
 	harmort=n/harmort;	
 		
 	aritmatik(toplam,n);
